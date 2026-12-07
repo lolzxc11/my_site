@@ -1,0 +1,32 @@
+﻿
+section {
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+
+.btn-primary {
+    background-color: #6c5ce7;
+    border-color: #6c5ce7;
+}
+
+.btn-primary:hover {
+    background-color: #5a4bcf;
+    border-color: #5a4bcf;
+}
